@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập jQuery cơ bản</title>
+
+    <link rel="stylesheet" href="insdex.css">
+
+    <!-- Thư viện jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="index.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>BÀI TẬP JQUERY CƠ BẢN</h1>
+        <p>Thực hành jQuery Selector và thao tác với các thành phần web</p>
+    </header>
+
+    <main>
+
+        <!-- Câu 1 -->
+        <section>
+            <h2>1. Ẩn hiện các block</h2>
+
+            <div id="demo-block">
+                <h3>Đây là tiêu đề H3</h3>
+                <p>Đây là đoạn văn bản mẫu.</p>
+                <div>Đây là một khối DIV.</div>
+            </div>
+
+            <button id="hide-btn">Ẩn</button>
+            <button id="show-btn">Hiện</button>
+            <button id="toggle-btn">Ẩn / Hiện</button>
+        </section>
+
+        <!-- Câu 2 -->
+        <section>
+            <h2>2. Tìm checkbox đang được chọn</h2>
+
+            <label>
+                <input type="checkbox" value="HTML"> HTML
+            </label>
+
+            <label>
+                <input type="checkbox" value="CSS"> CSS
+            </label>
+
+            <label>
+                <input type="checkbox" value="JavaScript"> JavaScript
+            </label>
+
+            <button id="check-btn">Hiển thị lựa chọn</button>
+            <p id="check-result">Kết quả sẽ hiển thị ở đây.</p>
+        </section>
+
+        <!-- Câu 3 -->
+        <section>
+            <h2>3. Tìm các option của select country</h2>
+
+            <select id="country">
+                <option value="VN">Việt Nam</option>
+                <option value="US">Hoa Kỳ</option>
+                <option value="JP">Nhật Bản</option>
+                <option value="KR">Hàn Quốc</option>
+            </select>
+
+            <button id="country-btn">Hiển thị các quốc gia</button>
+            <p id="country-result"></p>
+        </section>
+
+        <!-- Câu 4 -->
+        <section>
+            <h2>4. Tìm các thẻ img trong div menu</h2>
+
+            <div id="menu">
+                <img src="https://placehold.co/150x100?text=Image+1" alt="Ảnh 1">
+                <img src="https://placehold.co/150x100?text=Image+2" alt="Ảnh 2">
+                <img src="https://placehold.co/150x100?text=Image+3" alt="Ảnh 3">
+            </div>
+
+            <button id="img-btn">Thay đổi kích thước ảnh</button>
+            <p id="img-result"></p>
+        </section>
+
+        <!-- Câu 5 -->
+        <section>
+            <h2>5. Kiểm tra input chưa nhập dữ liệu</h2>
+
+            <input type="text" id="fullname" placeholder="Nhập họ và tên">
+            <input type="text" id="address" placeholder="Nhập địa chỉ">
+
+            <button id="validate-btn">Kiểm tra dữ liệu</button>
+            <p id="validate-result"></p>
+        </section>
+
+        <!-- Câu 6 -->
+        <section>
+            <h2>6. Thay đổi kiểu dáng các thành phần web</h2>
+
+            <h3>a. Màu nền các hàng của bảng và hiệu ứng hover</h3>
+
+            <table>
+                <tr>
+                    <th>Họ tên</th>
+                    <th>Tuổi</th>
+                </tr>
+                <tr>
+                    <td>Nguyễn Văn A</td>
+                    <td>20</td>
+                </tr>
+                <tr>
+                    <td>Trần Văn B</td>
+                    <td>21</td>
+                </tr>
+                <tr>
+                    <td>Lê Văn C</td>
+                    <td>22</td>
+                </tr>
+            </table>
+
+            <h3>b. Ảnh nền và đường kẻ cho các vùng</h3>
+
+            <div class="region">Vùng nội dung 1</div>
+            <div class="region">Vùng nội dung 2</div>
+
+            <h3>c. Nội dung thông báo tùy biến</h3>
+
+            <div id="message">Đây là thông báo ban đầu.</div>
+
+            <button id="message-btn">Thay đổi thông báo</button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Bài thực hành jQuery cơ bản</p>
+    </footer>
+
+</body>
+</html>

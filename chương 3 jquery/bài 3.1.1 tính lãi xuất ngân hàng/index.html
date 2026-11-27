@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tính lãi suất ngân hàng</title>
+
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>TÍNH LÃI SUẤT NGÂN HÀNG</h1>
+        <p class="description">Chương trình tính lãi đơn theo số năm</p>
+
+        <div class="form-group">
+            <label for="money">Số tiền vay (triệu đồng):</label>
+            <input type="number" id="money" placeholder="Nhập số tiền vay">
+        </div>
+
+        <div class="form-group">
+            <label for="interest">Lãi suất (%/năm):</label>
+            <input type="number" id="interest" placeholder="Nhập lãi suất">
+        </div>
+
+        <div class="form-group">
+            <label for="years">Số năm:</label>
+            <input type="number" id="years" placeholder="Nhập số năm">
+        </div>
+
+        <button onclick="calculateInterest()">Tính lãi suất</button>
+
+        <div id="result">
+            Kết quả sẽ hiển thị ở đây.
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #2563eb;
+    margin-bottom: 18px;
+}
+
+h3 {
+    margin: 15px 0 10px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    margin: 10px 5px 5px 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+input[type="text"],
+select {
+    padding: 10px;
+    margin: 8px 5px 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.error {
+    border: 2px solid red !important;
+    background-color: #ffe6e6;
+}
+
+#menu {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 15px 0;
+}
+
+#menu img {
+    width: 150px;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+td, th {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #dbeafe;
+}
+
+.region {
+    padding: 25px;
+    margin: 10px 0;
+    border: 2px solid #2563eb;
+    background-image: url("https://placehold.co/600x100/e0f2fe/2563eb");
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+}
+
+#message {
+    background-color: #e0f2fe;
+    border-left: 5px solid #2563eb;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+#check-result,
+#country-result,
+#img-result,
+#validate-result {
+    margin-top: 12px;
+    color: #2563eb;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e293b;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    #menu img {
+        width: 100%;
+    }
+}
